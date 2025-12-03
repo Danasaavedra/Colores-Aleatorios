@@ -5,7 +5,7 @@ const colorAbajo = document.getElementById('abajo')
 
 
 function randomHexColorGenerator() {
-    let digitos = '0123456789abcdef';
+    let digitos = '0123456789ABCDEF';
     let colorHex = '#'
 
     for (let i = 0; i < 6; i++) {
